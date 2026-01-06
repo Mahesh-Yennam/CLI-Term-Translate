@@ -12,8 +12,8 @@ tran
 
 tran --help
 
-// to see the list of languages supported
 tran -l 
+// to see the list of languages supported
 
 ![tran](images/tran.png)
 
