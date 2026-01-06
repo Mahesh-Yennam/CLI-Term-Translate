@@ -12,9 +12,11 @@ tran
 
 tran --help
 
-tran -l     // to see the list of languages supported
+// to see the list of languages supported
+tran -l 
 
+![tran](images/tran.png)
 
+![list](images/list.png)
 
-
-
+![translation](images/translation.png)
